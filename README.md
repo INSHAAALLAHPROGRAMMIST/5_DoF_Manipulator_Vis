@@ -58,4 +58,6 @@ Forward (`forward.py`) and inverse (`inverce.py`) kinematics of a 5-DoF agricult
 
 ## Litsenziya
 
-Loyiha oçiq, ta’lim maqsadlarida erkin foydalaniş mumkin. Alohida litsenziya fayli yöq.
+Bu loyiha **Hippocratic License 3.0** (Copyleft va Military Activities modullari) hamda muallifning qö'şimça şartlari ostida beriladi: [`LICENSE`](LICENSE) (huquqiy kuçi inglizça matnda), özbekça tuşuntirma: [`LICENSE-uz.md`](LICENSE-uz.md).
+
+Qisqaça: kod bepul va ochiq, lekin **qurol va mudofaa sanoatida, insonlar hayotiga xavf soluvçi tizimlarda, harom oziq-ovqat (spirtli içimlik, çöçqa, it, muşuk, eşak göşti va boşqalar) sanoatida hamda inson axloqi, ta'limi va tarbiyasiga ziyon yetkazuvçi sohalarda ishlatilmaydi.** Bu litsenziya ishlatiş sohasini çeklagani uçun «oçiq manba» (OSI) litsenziyasi emas.
