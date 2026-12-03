@@ -150,12 +150,12 @@ def inverse_kinematics(E_x, E_y, E_z, n_x, n_y, n_z):
     return A, B, C, D, E
 
 # ===============================================================================
-# ФУНКЦИИ ДЛЯ СОЗДАНИЯ 3D ОБЪЕКТОВ / 3D OBYEKTLARNI YARATISH FUNKSIYALARI
+# ФУНКЦИИ ДЛЯ ПОСТРОЕНИЯ 3D ОБЪЕКТОВ / 3D OBYEKTLARNI QURISH FUNKSIYALARI
 # ===============================================================================
 
 def create_platform_vertices(center_x, platform_width=40, platform_length=25, platform_height=15):
-    """Parallelepiped platformaning uchlarini yaratish
-    Создает вершины параллелепипеда платформы
+    """Parallelepiped platformaning uchlarini hisoblash
+    Вычисляет вершины параллелепипеда платформы
     
     Args:
         center_x: Центр по оси X / X o'qi bo'yicha markaz
@@ -181,8 +181,8 @@ def create_platform_vertices(center_x, platform_width=40, platform_length=25, pl
     return vertices
 
 def create_fence_vertices(fence_width=120, fence_length=40, fence_height=60, x_offset=70, y_offset=35):
-    """Pomidor egatlari parallelepiped uchlarini yaratish - bir joyda turadi
-    Создает вершины параллелепипеда грядок помидоров - остается на месте
+    """Pomidor egatlari parallelepiped uchlarini hisoblash - bir joyda turadi
+    Вычисляет вершины параллелепипеда грядок помидоров - остается на месте
     
     Args:
         fence_width: Ширина грядки / Egat kengligi (120)
@@ -259,15 +259,15 @@ current_n_y = n_y0
 current_n_z = n_z0
 
 # ===============================================================================
-# СОЗДАНИЕ ГЛАВНОГО ОКНА И 3D ГРАФИКА / ASOSIY OYNA VA 3D GRAFIK YARATISH
+# ПОСТРОЕНИЕ ГЛАВНОГО ОКНА И 3D ГРАФИКА / ASOSIY OYNA VA 3D GRAFIK QURISH
 # ===============================================================================
 plt.close('all')  # Закрыть все предыдущие окна / Barcha oldingi oynalarni yopish
 
-# Создание фигуры размером 14x9 дюймов / 14x9 dyuymli figura yaratish
+# Подготовка фигуры размером 14x9 дюймов / 14x9 dyuymli figura tayyorlash
 fig = plt.figure(figsize=(14, 9))
 
-# Создание 3D осей: [left, bottom, width, height] в долях от размера окна
-# 3D o'qlarni yaratish: [chap, past, kenglik, balandlik] oyna o'lchamidan ulush sifatida
+# Размещение 3D осей: [left, bottom, width, height] в долях от размера окна
+# 3D o'qlarni joylashtirish: [chap, past, kenglik, balandlik] oyna o'lchamidan ulush sifatida
 ax = fig.add_axes([0.22, 0.05, 0.76, 0.90], projection='3d')
 ax.set_facecolor('#f7f7f7')  # Светло-серый фон / Och kulrang fon
 
@@ -289,7 +289,7 @@ ax.plot([0, 0], [0, 0], [0, axis_len], color='blue',  linewidth=1)  # Z o'qi - k
 A, B, C, D, E = inverse_kinematics(E_x0, E_y0, E_z0, n_x0, n_y0, n_z0)
 
 # ===============================================================================
-# СОЗДАНИЕ ПОДВИЖНОЙ ПЛАТФОРМЫ / HARAKATLANUVCHI PLATFORMANI YARATISH
+# ПОСТРОЕНИЕ ПОДВИЖНОЙ ПЛАТФОРМЫ / HARAKATLANUVCHI PLATFORMANI QURISH
 # ===============================================================================
 # Platformani chizish / Рисуем платформу
 platform_vertices = create_platform_vertices(A[0])  # A nuqtasining X koordinatasi asosida / На основе X координаты точки A
@@ -316,7 +316,7 @@ for i in range(4):
     platform_lines.append(line)
 
 # ===============================================================================
-# СОЗДАНИЕ НЕПОДВИЖНЫХ ГРЯДОК ПОМИДОРОВ / QO'ZG'ALMAS POMIDOR EGATLARI
+# ПОСТРОЕНИЕ НЕПОДВИЖНЫХ ГРЯДОК ПОМИДОРОВ / QO'ZG'ALMAS POMIDOR EGATLARI
 # ===============================================================================
 # Pomidor egatlarini chizish (ikki yonda, bir joyda turadi)
 # Рисуем грядки помидоров (с двух сторон, остаются на месте)
@@ -446,7 +446,7 @@ fig.text(0.02, 0.76, 'n_x:', fontsize=12, fontweight='bold')      # Birlik vekto
 fig.text(0.02, 0.72, 'n_y:', fontsize=12, fontweight='bold')      # Birlik vektorning Y komponenti
 fig.text(0.02, 0.68, 'n_z:', fontsize=12, fontweight='bold')      # Birlik vektorning Z komponenti
 
-# Создание текстовых полей с начальными значениями / Boshlang'ich qiymatlar bilan matn maydonlarini yaratish
+# Добавление текстовых полей с начальными значениями / Boshlang'ich qiymatlar bilan matn maydonlarini qo'shish
 ex_textbox = TextBox(ex_ax, '', initial=str(E_x0))  # E_x параметри uchun TextBox
 ey_textbox = TextBox(ey_ax, '', initial=str(E_y0))  # E_y параметри uchun TextBox
 ez_textbox = TextBox(ez_ax, '', initial=str(E_z0))  # E_z параметри uchun TextBox

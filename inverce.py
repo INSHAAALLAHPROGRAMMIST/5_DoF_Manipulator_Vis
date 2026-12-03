@@ -178,7 +178,7 @@ def inverse_kinematics(E_x, E_y, E_z, n_x, n_y, n_z):
 
 
 # ===============================================================================
-# 3D OBYEKTLARNI YARATISH
+# 3D OBYEKTLARNI QURISH
 # ===============================================================================
 def create_platform_vertices(cx, w=40, ln=25, h=15):
     hw, hl = w/2, ln/2
@@ -215,7 +215,7 @@ current_n_y = float(n_y0)
 current_n_z = float(n_z0)
 
 # ===============================================================================
-# GRAFIK OYNA YARATISH
+# GRAFIK OYNA QURISH
 # ===============================================================================
 plt.close('all')
 fig = plt.figure(figsize=(16, 10))

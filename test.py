@@ -203,10 +203,10 @@ def forward_kinematics(alpha, beta, gamma):
 
 
 # ===============================================================================
-# ФУНКЦИИ ДЛЯ СОЗДАНИЯ 3D ОБЪЕКТОВ / 3D OBYEKTLARNI YARATISH FUNKSIYALARI
+# ФУНКЦИИ ДЛЯ ПОСТРОЕНИЯ 3D ОБЪЕКТОВ / 3D OBYEKTLARNI QURISH FUNKSIYALARI
 # ===============================================================================
 def create_platform_vertices(center_x, platform_width=40, platform_length=25, platform_height=15):
-    """Parallelepiped platformaning uchlarini yaratish"""
+    """Parallelepiped platformaning uchlarini hisoblash"""
     hw = platform_width / 2
     hl = platform_length / 2
     
@@ -224,7 +224,7 @@ def create_platform_vertices(center_x, platform_width=40, platform_length=25, pl
 
 
 def create_fence_vertices(fence_width=120, fence_length=40, fence_height=60, x_offset=70, y_offset=35):
-    """Pomidor egatlari parallelepiped uchlarini yaratish"""
+    """Pomidor egatlari parallelepiped uchlarini hisoblash"""
     hw = fence_width / 2
     hl = fence_length / 2
     
@@ -261,7 +261,7 @@ current_n_y = n_y0
 current_n_z = n_z0
 
 # ===============================================================================
-# СОЗДАНИЕ ГЛАВНОГО ОКНА / ASOSIY OYNA YARATISH
+# ПОСТРОЕНИЕ ГЛАВНОГО ОКНА / ASOSIY OYNA QURISH
 # ===============================================================================
 plt.close('all')
 fig = plt.figure(figsize=(14, 9))
@@ -289,7 +289,7 @@ if not valid:
     E = np.array([50.0, 0.0, 40.0])
 
 # ===============================================================================
-# СОЗДАНИЕ ПЛАТФОРМЫ / PLATFORMA YARATISH
+# ПОСТРОЕНИЕ ПЛАТФОРМЫ / PLATFORMA QURISH
 # ===============================================================================
 platform_vertices = create_platform_vertices(A[0])
 platform_lines = []
@@ -312,7 +312,7 @@ for i in range(4):
     platform_lines.append(line)
 
 # ===============================================================================
-# СОЗДАНИЕ ГРЯДОК ПОМИДОРОВ / POMIDOR EGATLARI
+# ПОСТРОЕНИЕ ГРЯДОК ПОМИДОРОВ / POMIDOR EGATLARI
 # ===============================================================================
 fence_lines = []
 
@@ -873,7 +873,7 @@ def forward_kinematics(alpha, beta, gamma):
 
 
 # ===============================================================================
-# 3D OBYEKTLARNI YARATISH
+# 3D OBYEKTLARNI QURISH
 # ===============================================================================
 def create_platform_vertices(center_x, platform_width=40, platform_length=25, platform_height=15):
     hw = platform_width / 2
@@ -935,7 +935,7 @@ current_n_y = n_y0
 current_n_z = n_z0
 
 # ===============================================================================
-# GRAFIK OYNA YARATISH
+# GRAFIK OYNA QURISH
 # ===============================================================================
 plt.close('all')
 fig = plt.figure(figsize=(14, 9))
@@ -1439,7 +1439,7 @@ def forward_kinematics(alpha, beta, gamma):
 
 
 # ===============================================================================
-# 3D OBYEKTLARNI YARATISH
+# 3D OBYEKTLARNI QURISH
 # ===============================================================================
 def create_platform_vertices(center_x, platform_width=40, platform_length=25, platform_height=15):
     hw, hl = platform_width/2, platform_length/2
@@ -1476,7 +1476,7 @@ current_E_x, current_E_y, current_E_z = E_x0, E_y0, E_z0
 current_n_x, current_n_y, current_n_z = n_x0, n_y0, n_z0
 
 # ===============================================================================
-# GRAFIK OYNA YARATISH
+# GRAFIK OYNA QURISH
 # ===============================================================================
 plt.close('all')
 fig = plt.figure(figsize=(15, 10))
@@ -1921,7 +1921,7 @@ def forward_kinematics(alpha, beta, gamma):
 
 
 # ===============================================================================
-# 3D OBYEKTLARNI YARATISH
+# 3D OBYEKTLARNI QURISH
 # ===============================================================================
 def create_platform_vertices(center_x, platform_width=40, platform_length=25, platform_height=15):
     hw, hl = platform_width/2, platform_length/2
@@ -1958,7 +1958,7 @@ current_E_x, current_E_y, current_E_z = E_x0, E_y0, E_z0
 current_n_x, current_n_y, current_n_z = n_x0, n_y0, n_z0
 
 # ===============================================================================
-# GRAFIK OYNA YARATISH
+# GRAFIK OYNA QURISH
 # ===============================================================================
 plt.close('all')
 fig = plt.figure(figsize=(15, 10))

@@ -288,4 +288,4 @@ Bu ikkala natija bir xil, demak formulalar to'g'ri!
 
 ---
 
-*Bu hujjat joriy loyiha uchun yaratilgan va boshqa manipulyatorlar uchun moslashtirilishi kerak.*
+*Bu hujjat joriy loyiha uchun tuzilgan va boshqa manipulyatorlar uchun moslashtirilishi kerak.*
